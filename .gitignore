@@ -1,0 +1,40 @@
+# Python and local tools
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.log
+*.tmp
+*.bak
+*.zip
+
+# Local recordings, SoundFonts and edited banks
+*.wav
+*.mp3
+*.mp4
+*.sf2
+*.sf3
+*.csv
+!/wave_editor/user_bank.csv
+!/samples/Redline.csv
+/wave_editor/custom/
+/custom/
+
+# WonderWitch and host test output
+*.fx
+!/ws_midi_synth.fx
+*.exe
+*.bin
+*.obj
+*.o
+*.map
+*.raw
+*.frame
+/src/*.asm

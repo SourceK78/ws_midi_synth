@@ -1,0 +1,9 @@
+name: ws_midi_synth
+info: WS MIDI SYNTH
+mode: 7
+source: ws_midi_synth.bin
+output: ws_midi_synth.fx
+
+
+
+
